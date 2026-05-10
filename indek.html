@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan | ARFAN & HINDUN </title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader">
+      <div class="ring"></div>
+      <span>Loading...</span>
+    </div>
+  </div>
+
+  <!-- Opening Screen -->
+  <section id="opening">
+    <div class="overlay"></div>
+    <div class="opening-content">
+      <p class="wedding-date">25 . 05 . 2026</p>
+      <h1 class="couple-name">ARFAN<span>&</span> HINDUN</h1>
+      <p class="subtitle">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+      <p class="guest-name" id="guest-name">Tamu Undangan</p>
+      <button id="open-invitation" class="btn-gold">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-photo">
+        <img src="sampel2.jpeg" alt="Pasangan" />
+      </div>
+      <div class="hero-text">
+        <h2>ARFAN & ARFAN</h2>
+        <p>25 Mei 2026</p>
+        <p class="quote">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri..." (QS. Ar-Rum:21)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown -->
+  <section id="countdown">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="countdown-container">
+      <div class="countdown-item"><span id="days">00</span><small>Hari</small></div>
+      <div class="countdown-item"><span id="hours">00</span><small>Jam</small></div>
+      <div class="countdown-item"><span id="minutes">00</span><small>Menit</small></div>
+      <div class="countdown-item"><span id="seconds">00</span><small>Detik</small></div>
+    </div>
+  </section>
+
+  <!-- Info Acara -->
+  <section id="event-info">
+    <h2>Acara Pernikahan</h2>
+    <div class="event-card">
+      <div class="event">
+        <h3>Akad Nikah</h3>
+        <p>09:00 - 11:00 WIB</p>
+        <p>Gedung Serbaguna, Jakarta</p>
+      </div>
+      <div class="event">
+        <h3>Resepsi</h3>
+        <p>12:00 - 17:00 WIB</p>
+        <p>Hotel Mewah, Jakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <h2>Perjalanan Cinta</h2>
+    <div class="timeline-container">
+      <div class="timeline-item" data-aos>
+        <div class="timeline-date">2018</div>
+        <div class="timeline-text">Pertemuan pertama di kampus</div>
+      </div>
+      <div class="timeline-item" data-aos>
+        <div class="timeline-date">2020</div>
+        <div class="timeline-text">Mulai serius dan bertunangan</div>
+      </div>
+      <div class="timeline-item" data-aos>
+        <div class="timeline-date">2026</div>
+        <div class="timeline-text">Menikah! ❤️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery Prewedding</h2>
+    <div class="gallery-grid">
+      <img src="sampel1.jpeg" alt="Gallery 1" />
+      <img src="sampel2.jpeg" alt="Gallery 2" />
+    <img src="sampel3.jpeg" alt="gallery 3">
+      <img src="sampel4.jpeg" alt="Gallery 4" />
+    </div>
+  </section>
+
+  <!-- Love Story -->
+  <section id="love-story">
+    <h2>Love Story</h2>
+    <p class="story-text">Sejak pertama bertemu di perpustakaan, kami tahu ada yang istimewa. Perjalanan panjang penuh tawa dan air mata akhirnya membawa kami ke pelaminan. Terima kasih untuk setiap doa dan dukungan.</p>
+  </section>
+
+  <!-- Lokasi -->
+  <section id="location">
+    <h2>Lokasi Acara</h2>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0!2d106.8!3d-6.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTInMDAuMCJTIDEwNsKwNDgnMDAuMCJF!5e0!3m2!1sid!2sid!4v1" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp">
+    <h2>Konfirmasi Kehadiran</h2>
+    <form id="rsvp-form">
+      <input type="text" placeholder="Nama" required />
+      <select required>
+        <option value="">Jumlah tamu</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+      <button type="submit" class="btn-gold">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Ucapan & Doa -->
+  <section id="wishes">
+    <h2>Ucapan & Doa</h2>
+    <div id="wish-list"></div>
+    <form id="wish-form">
+      <input type="text" placeholder="Nama" required />
+      <textarea placeholder="Tulis ucapan..." required></textarea>
+      <button type="submit" class="btn-gold">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Hadiah Digital -->
+  <section id="gift">
+    <h2>Hadiah Digital</h2>
+    <p>Doa restu adalah hadiah terbaik. Namun jika ingin memberi tanda kasih, silakan melalui:</p>
+    <div class="ewallet">
+      <div>BCA:1393662721 a.n. ARFAN IRSANI RAHMAT</div>
+      <div>DANA: 087754766011</div>
+    </div>
+  </section>
+
+  <!-- Tombol Share -->
+  <div id="share-button">Bagikan Undangan</div>
+
+  <!-- Footer -->
+  <footer>
+    <p>"Semoga SAYA CEPAT NIKAH JUGA."</p>
+    <p>&copy; 2026 ARFAN & HINDUN</p>
+  </footer>
+
+  <!-- Musik -->
+  <audio id="bgm" loop>
+    <source src="https://soundcloud.com/heygwuapo/free-bans?in=hustleraphiphop/sets/new-plugg-music-plugg&si=c4378cb687d74935a5407d5c1b4f6211&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" type="audio/mpeg" />
+  </audio>
+  <button id="music-toggle">🎵</button>
+
+  <!-- Floating Flowers (Canvas) -->
+  <canvas id="flowerCanvas"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1"></script>
+  <script src="script.js"></script>
+</body>
+</html>
